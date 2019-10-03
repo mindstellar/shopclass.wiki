@@ -1,6 +1,3 @@
-Cron
-====
-
 ### From OSClass
 
 Cron is a time-based job scheduler in Unix-like computer operating systems. Cron enables users to schedule jobs (commands or shell scripts) to run periodically at certain times or dates. It is commonly used to automate system maintenance or administration. Osclass has a built-in functionality in case your system has no cron daemon, you could enable/disable it from the admin panel, general settings > cron. It's recommended to read more about [CRON on the wikipedia](http://en.wikipedia.org/wiki/Cron). It's also recommended to use your system's CRON instead of the built-in functionality of Osclass, since you will get better results with the first one. We use this functionality to run a few jobs as sending email alerts or counting number of items per category.
@@ -33,17 +30,14 @@ Configure the built-in functionality with Osclass
 -------------------------------------------------
 
 To use the built-in functionality you need to **check** the Auto-cron option on the admin panel, under Settings > Cron.
-
-[Settings cron check.png](Settings_cron_check.png)
+![600px-Settings_cron_check](https://user-images.githubusercontent.com/1062985/66152289-cb99fd80-e636-11e9-8b83-a2d9d86d0b8d.png)
 
 Configure your system's CRON with Osclass
 -----------------------------------------
 
 To use your system's CRON functionality you need to **uncheck** the Auto-cron option on the admin panel, under _Settings > Cron settings_.
 
-[Settings cron.png](settings_cron.png)
-
-  
+![600px-Settings_cron](https://user-images.githubusercontent.com/1062985/66152288-cb99fd80-e636-11e9-9a9b-7456b64c1e9c.png)
 
 Cron is only available on Unix system (Linux, Mac should have, but I never played with it). Most of the web servers out there are running a Linux distribution, so it should be no problem at all. Windows systems have several alternatives to CRON which work in different ways. Usually, you need to SSH your server (access via SSH) and type on the command line/terminal this
 ```
